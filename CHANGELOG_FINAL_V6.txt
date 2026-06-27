@@ -1,0 +1,20 @@
+CHANGELOG FINAL V6 — Porsche Wiki
+
+Geändert:
+- Inhaltlich von Porsche Wiki auf Porsche Wiki umgestellt
+- Startseite stärker als Welcome-/Wiki-Portal aufgebaut
+- Startvideo sichtbar als großes Cinema-Element eingebaut
+- Silhouette nur noch im Startbereich verwendet
+- Modellseite auf Porsche-Modellfamilien erweitert
+- Galerie auf Fahrzeugbilder umgestellt
+- Geschichte breiter auf Porsche als Marke ausgerichtet
+- Technikseite allgemeiner und verständlicher gestaltet
+- Texte ohne KI-/Entwurfsformulierung bereinigt
+- Responsive Design weiter verbessert
+- Dokumentation aktualisiert
+
+Prüfung:
+- lokale Pfade geprüft
+- JavaScript-Syntax geprüft
+- HTML-Grundstruktur geprüft
+- CSS-Klammern geprüft

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Porsche Wiki</title>
+  <meta name="description" content="Kontaktseite des Porsche Wiki Webprojekts mit sauberem Formularlayout.">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kontakt | Porsche Wiki">
+  <meta property="og:description" content="Kontaktseite des Porsche Wiki Webprojekts mit sauberem Formularlayout.">
+  <meta property="og:image" content="assets/images/hero-silhouette.webp">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/icons/porsche-emblem.png" as="image">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="subpage" data-page="kontakt">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Porsche Wiki Startseite">
+      <span class="brand__mark" aria-hidden="true">
+        <img src="assets/icons/porsche-emblem.png" alt="">
+      </span>
+      <span class="brand__copy">
+        <span class="brand__name">Porsche</span>
+        <span class="brand__sub">Wiki</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" data-nav-toggle aria-label="Navigation öffnen" aria-controls="main-navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="main-navigation" data-nav aria-label="Hauptnavigation">
+      <a href="index.html" class="nav__link">Start</a>
+          <a href="geschichte.html" class="nav__link">Geschichte</a>
+          <a href="modelle.html" class="nav__link">Modelle</a>
+          <a href="technik.html" class="nav__link">Technik</a>
+          <a href="galerie.html" class="nav__link">Galerie</a>
+          <a href="projekt.html" class="nav__link">Projekt</a>
+          <a href="kontakt.html" class="nav__link is-active" aria-current="page">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero page-hero--wiki">
+      <div class="page-hero__text reveal">
+        <p class="eyebrow">Kontakt</p>
+        <h1>Kontakt und Rückfragen.</h1>
+        <p>Der Kontaktbereich bleibt bewusst ruhig und seriös. Er gehört zum vollständigen Webauftritt, ohne den Fokus der Website zu stören.</p>
+      </div>
+      <img class="page-hero__image reveal" src="assets/images/user/user-03.webp" alt="Porsche Fahrzeugbild für den Kontaktbereich">
+    </section>
+
+    <section class="section contact-layout">
+      <div class="contact-card reveal">
+        <p class="eyebrow">Projektkontakt</p>
+        <h2>Porsche Wiki</h2>
+        <p>Schulisches Webprojekt über Porsche-Geschichte, Modellfamilien, Technik, Galerie und Gestaltung.</p>
+        <div class="contact-lines">
+          <span><strong>Art:</strong> Mehrseiten-Webauftritt</span>
+          <span><strong>Technik:</strong> HTML, CSS, JavaScript</span>
+          <span><strong>Status:</strong> final für Abgabe vorbereitet</span>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" action="#" method="post">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Dein Name">
+        </label>
+        <label>
+          <span>E-Mail</span>
+          <input type="email" name="email" placeholder="name@example.de">
+        </label>
+        <label>
+          <span>Nachricht</span>
+          <textarea name="message" rows="6" placeholder="Nachricht schreiben"></textarea>
+        </label>
+        <button class="btn btn--primary" type="submit">Nachricht vorbereiten</button>
+        <p class="form-note">Das Formular ist lokal vorbereitet und sendet keine echten Daten ab.</p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__brand">
+      <img src="assets/icons/porsche-emblem.png" alt="" aria-hidden="true">
+      <div>
+        <strong>Porsche Wiki</strong>
+        <span>Mehrseiten-Webauftritt · Geschichte · Modelle · Technik · Galerie</span>
+      </div>
+    </div>
+    <div class="footer__links">
+      <a href="kontakt.html">Kontakt</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="projekt.html">Projekt</a>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" data-to-top aria-label="Zurück nach oben">↑</button>
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

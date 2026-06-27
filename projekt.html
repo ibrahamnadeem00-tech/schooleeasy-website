@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projekt | Porsche Wiki</title>
+  <meta name="description" content="Projektseite zum professionellen Porsche Wiki Mehrseiten-Webauftritt mit Responsive Design.">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projekt | Porsche Wiki">
+  <meta property="og:description" content="Projektseite zum professionellen Porsche Wiki Mehrseiten-Webauftritt mit Responsive Design.">
+  <meta property="og:image" content="assets/images/hero-silhouette.webp">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/icons/porsche-emblem.png" as="image">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="subpage" data-page="projekt">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Porsche Wiki Startseite">
+      <span class="brand__mark" aria-hidden="true">
+        <img src="assets/icons/porsche-emblem.png" alt="">
+      </span>
+      <span class="brand__copy">
+        <span class="brand__name">Porsche</span>
+        <span class="brand__sub">Wiki</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" data-nav-toggle aria-label="Navigation öffnen" aria-controls="main-navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="main-navigation" data-nav aria-label="Hauptnavigation">
+      <a href="index.html" class="nav__link">Start</a>
+          <a href="geschichte.html" class="nav__link">Geschichte</a>
+          <a href="modelle.html" class="nav__link">Modelle</a>
+          <a href="technik.html" class="nav__link">Technik</a>
+          <a href="galerie.html" class="nav__link">Galerie</a>
+          <a href="projekt.html" class="nav__link is-active" aria-current="page">Projekt</a>
+          <a href="kontakt.html" class="nav__link">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero page-hero--wiki">
+      <div class="page-hero__text reveal">
+        <p class="eyebrow">Projekt</p>
+        <h1>Mehrseiten-Webauftritt statt Onepager.</h1>
+        <p>Diese Seite erklärt die Umsetzung: Porsche-Wiki, sichtbares Startvideo, responsives Layout, saubere Struktur und hochwertige Bildsprache.</p>
+      </div>
+      <img class="page-hero__image reveal" src="assets/images/start/start-04.webp" alt="Porsche Projektbild in Studiooptik">
+    </section>
+
+    <section class="section project-board">
+      <article class="project-card reveal">
+        <span>01</span>
+        <h3>Inhaltliche Umstellung</h3>
+        <p>Die Website behandelt Porsche insgesamt und nicht mehr ausschließlich den 911. Der 911 bleibt ein wichtiger Teil, aber nicht das ganze Thema.</p>
+      </article>
+      <article class="project-card reveal">
+        <span>02</span>
+        <h3>Startvideo sichtbar</h3>
+        <p>Das Video ist als großes Cinema-Element auf der Startseite eingebaut und nicht mehr versteckt oder zu dunkel im Hintergrund.</p>
+      </article>
+      <article class="project-card reveal">
+        <span>03</span>
+        <h3>Bildkonzept bereinigt</h3>
+        <p>Die Silhouette ist nur noch Startmotiv. Modell- und Galerieflächen nutzen richtige Fahrzeugbilder aus den bereitgestellten Assets.</p>
+      </article>
+      <article class="project-card reveal">
+        <span>04</span>
+        <h3>Responsive Design</h3>
+        <p>Navigation, Karten, Video, Timeline, Modellraster und Galerie passen sich an Desktop, Tablet und Handy an.</p>
+      </article>
+    </section>
+
+    <section class="section check-panel reveal">
+      <h2>Bewertungscheck</h2>
+      <div class="check-grid">
+        <div><strong>Struktur</strong><span>Mehrere Seiten mit klarer Navigation.</span></div>
+        <div><strong>Design</strong><span>Dunkler Premium-Look, große Bilder, ruhige Flächen.</span></div>
+        <div><strong>Technik</strong><span>HTML, CSS und JavaScript getrennt und nachvollziehbar.</span></div>
+        <div><strong>Interaktivität</strong><span>Filter, Suche, Modal, Tabs, Timeline, Lightbox.</span></div>
+        <div><strong>Responsiveness</strong><span>Layout für große und kleine Bildschirme optimiert.</span></div>
+        <div><strong>Präsentation</strong><span>Projektseite erklärt die wichtigsten Entscheidungen.</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__brand">
+      <img src="assets/icons/porsche-emblem.png" alt="" aria-hidden="true">
+      <div>
+        <strong>Porsche Wiki</strong>
+        <span>Mehrseiten-Webauftritt · Geschichte · Modelle · Technik · Galerie</span>
+      </div>
+    </div>
+    <div class="footer__links">
+      <a href="kontakt.html">Kontakt</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="projekt.html">Projekt</a>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" data-to-top aria-label="Zurück nach oben">↑</button>
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

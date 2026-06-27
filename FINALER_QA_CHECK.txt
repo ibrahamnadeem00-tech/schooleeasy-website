@@ -1,0 +1,21 @@
+Finaler QA-Check — Porsche Wiki FINAL V6
+
+Erledigt:
+- Mehrseiten-Struktur vorhanden
+- kein Onepager
+- Startvideo sichtbar eingebunden
+- Silhouette nur im Startbereich genutzt
+- Modell-/Galeriebilder auf Fahrzeugbilder umgestellt
+- Responsive Design umgesetzt
+- Navigation, Filter, Tabs, Timeline, Modal und Lightbox vorhanden
+- Kontakt und Impressum vorhanden
+- Dokumentation aktualisiert
+
+Unsicher:
+- Ein echter visueller Test auf dem Schul-PC oder Handy muss noch lokal durchgeführt werden.
+
+Fehlt noch:
+- Einmal im Browser öffnen und alle Seiten durchklicken.
+
+Nächster Schritt:
+- website/index.html starten und Desktop-/Handygröße testen.

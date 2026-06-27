@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start | Porsche Wiki</title>
+  <meta name="description" content="Porsche Wiki als professioneller Mehrseiten-Webauftritt mit Video, Geschichte, Modellen, Technik und Galerie.">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Start | Porsche Wiki">
+  <meta property="og:description" content="Porsche Wiki als professioneller Mehrseiten-Webauftritt mit Video, Geschichte, Modellen, Technik und Galerie.">
+  <meta property="og:image" content="assets/images/hero-silhouette.webp">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/icons/porsche-emblem.png" as="image">
+  <link rel="preload" href="assets/videos/hero-preview.mp4" as="video" type="video/mp4">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home" data-page="index">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Porsche Wiki Startseite">
+      <span class="brand__mark" aria-hidden="true">
+        <img src="assets/icons/porsche-emblem.png" alt="">
+      </span>
+      <span class="brand__copy">
+        <span class="brand__name">Porsche</span>
+        <span class="brand__sub">Wiki</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" data-nav-toggle aria-label="Navigation öffnen" aria-controls="main-navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="main-navigation" data-nav aria-label="Hauptnavigation">
+      <a href="index.html" class="nav__link is-active" aria-current="page">Start</a>
+          <a href="geschichte.html" class="nav__link">Geschichte</a>
+          <a href="modelle.html" class="nav__link">Modelle</a>
+          <a href="technik.html" class="nav__link">Technik</a>
+          <a href="galerie.html" class="nav__link">Galerie</a>
+          <a href="projekt.html" class="nav__link">Projekt</a>
+          <a href="kontakt.html" class="nav__link">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="hero wiki-hero" aria-label="Startbereich">
+      <div class="hero__media hero__media--silhouette" aria-hidden="true">
+        <img class="hero__fallback hero__fallback--show" src="assets/images/hero-silhouette.webp" alt="">
+      </div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="hero__content hero__content--wide reveal">
+        <p class="eyebrow">Porsche Wiki</p>
+        <h1>Porsche verstehen. Nicht nur ansehen.</h1>
+        <p class="lead">Ein hochwertiger Mehrseiten-Webauftritt über Porsche: Geschichte, Modellfamilien, Technik, Motorsport-Gefühl und Design — klar aufgebaut wie ein digitales Wiki, aber gestaltet wie ein Premium-Showroom.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="modelle.html">Modelle entdecken</a>
+          <a class="btn btn--ghost" href="#cinema">Video ansehen</a>
+        </div>
+      </div>
+
+      <aside class="hero__panel hero__panel--wiki reveal" aria-label="Kurzübersicht">
+        <span>Wiki-Struktur</span>
+        <strong>8</strong>
+        <p>getrennte Seiten statt Onepager: übersichtlich, professionell und gut erklärbar.</p>
+      </aside>
+    </section>
+
+    <section class="cinema-section" id="cinema" aria-labelledby="cinemaTitle">
+      <div class="cinema-copy reveal">
+        <p class="eyebrow">Startvideo</p>
+        <h2 id="cinemaTitle">Der erste Blick soll wirken.</h2>
+        <p>Das Video ist jetzt bewusst sichtbar eingebaut: groß, ruhig, mit Cinemascope-Rahmen und klarer Willkommenswirkung. Die Silhouette bleibt als Startmotiv im Hintergrund, das Video ist der starke Blickfang.</p>
+      </div>
+
+      <div class="cinema-frame reveal">
+        <div class="cinema-frame__top">
+          <span>PORSCHE WIKI · OPENING SEQUENCE</span>
+          <button class="video-toggle" type="button" data-video-toggle aria-label="Video pausieren">Pause</button>
+        </div>
+        <video class="cinema-video" data-hero-video autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-video-poster.jpg">
+          <source src="assets/videos/hero-preview.mp4" type="video/mp4">
+          Dein Browser unterstützt dieses Video nicht.
+        </video>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="section__head reveal">
+        <p class="eyebrow">Wissensbereiche</p>
+        <h2>Wie ein Porsche-Wikipedia — nur schöner.</h2>
+        <p>Die Inhalte sind nicht auf den 911 begrenzt. Die Website führt durch Porsche als Marke, durch wichtige Modellfamilien, Technik und Bildwelten.</p>
+      </div>
+
+      <div class="entry-grid entry-grid--wiki">
+        <a class="entry-card reveal" href="geschichte.html">
+          <img src="assets/images/start/start-02.webp" alt="Porsche Fahrzeug in hochwertiger Studioansicht">
+          <span>Geschichte</span>
+          <strong>Von frühen Sportwagen bis zur modernen Marke</strong>
+        </a>
+        <a class="entry-card reveal" href="modelle.html">
+          <img src="assets/images/user/user-01.webp" alt="Porsche Fahrzeug als hochwertiges Modellbild">
+          <span>Modelle</span>
+          <strong>356, 911, 718, Taycan, Cayenne, Macan und mehr</strong>
+        </a>
+        <a class="entry-card reveal" href="technik.html">
+          <img src="assets/images/user/user-03.webp" alt="Porsche Fahrzeugdetail in dunkler Studiooptik">
+          <span>Technik</span>
+          <strong>Antrieb, Fahrwerk, Design und Elektrifizierung</strong>
+        </a>
+        <a class="entry-card reveal" href="galerie.html">
+          <img src="assets/images/user/user-05.webp" alt="Porsche Fahrzeug in dynamischer Perspektive">
+          <span>Galerie</span>
+          <strong>Starke Bilder ohne überladene Effekte</strong>
+        </a>
+      </div>
+    </section>
+
+    <section class="section wiki-intro">
+      <div class="wiki-intro__visual reveal">
+        <img src="assets/images/wiki/porsche-356-classic.webp" alt="Klassischer Porsche als historisches Bildmotiv">
+      </div>
+      <div class="wiki-intro__text reveal">
+        <p class="eyebrow">Porsche als Thema</p>
+        <h2>Mehr als ein einzelnes Modell.</h2>
+        <p>Die Seite behandelt Porsche als Gesamtwelt: Herkunft, Designidee, bekannte Modellfamilien, technische Merkmale und moderne Entwicklung. Der 911 bleibt wichtig, ist aber nicht mehr das einzige Thema.</p>
+        <div class="mini-facts">
+          <span>Mehrseiten</span>
+          <span>Responsive</span>
+          <span>Video-Hero</span>
+          <span>Wiki-Aufbau</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="feature-row">
+        <article class="feature-tile reveal">
+          <span>01</span>
+          <h3>Keine überladene Startseite</h3>
+          <p>Die Startseite empfängt stark, leitet aber sauber auf eigene Unterseiten weiter.</p>
+        </article>
+        <article class="feature-tile reveal">
+          <span>02</span>
+          <h3>Keine Silhouetten-Flut</h3>
+          <p>Die Silhouette bleibt als Startmotiv. Modell- und Galerieflächen nutzen echte Fahrzeugbilder aus deinen Assets.</p>
+        </article>
+        <article class="feature-tile reveal">
+          <span>03</span>
+          <h3>Professioneller Aufbau</h3>
+          <p>Navigation, Bildsprache, Inhalte und Interaktionen wirken wie ein sauber entwickelter Webauftritt.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__brand">
+      <img src="assets/icons/porsche-emblem.png" alt="" aria-hidden="true">
+      <div>
+        <strong>Porsche Wiki</strong>
+        <span>Mehrseiten-Webauftritt · Geschichte · Modelle · Technik · Galerie</span>
+      </div>
+    </div>
+    <div class="footer__links">
+      <a href="kontakt.html">Kontakt</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="projekt.html">Projekt</a>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" data-to-top aria-label="Zurück nach oben">↑</button>
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
